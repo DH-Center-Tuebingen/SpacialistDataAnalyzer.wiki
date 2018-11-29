@@ -1,7 +1,6 @@
 # Contents
 
 * **[Main Window](#main-window)**
-
 * **[Running an Analysis](#running-an-analysis)**
   * [Picking an Output Object](#picking-an-output-object)
   * [Filtering the Data](#filtering-the-data)
@@ -13,7 +12,6 @@
     * [Table Results](#table-results)
     * [Geomap Results](#geomap-results)
     * [Entity Details Browser](#entity-details-browser)
-
 * **[Saving and Loading an Analysis](#saving-and-loading-an-analysis)**
 
 # Main Window

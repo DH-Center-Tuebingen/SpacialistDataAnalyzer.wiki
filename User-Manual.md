@@ -14,6 +14,8 @@ The first step when running an analysis, is deciding what kind of information sh
 
 Additionally, the _Output_ tab includes a checkbox labeled _Perform hierarchical analysis_, which is checked by default. When performing a hierarchical analysis, the hierarchical nesting level of the selected output object in the database structure tree is considered, and only those entities in the database that are at the same hierarchical level as the one selected in the tree will be included in the analysis. If you prefer not to run the analysis hierarchically, then all entities of the selected output object in the database will be included in the analysis regardless of their nesting level.
 
+The selected output object will show a symbol in the _Output_ column of the _Database Structure_ tree to indicate the selection, e.g. `⊞`, when table output was selected.
+
 ## Filtering the Data
 After picking an output object, the data can be filtered before running the analysis. Filtering means to define conditions that decide whether a specific entity in the database shall be considered for the analysis or not.
 
@@ -23,6 +25,8 @@ To define a filter, go to the _Filter_ tab in the _Analysis Options_ pane. In th
 * In the _Value Transformation_ column, you can define a value transformation before the filtering is applied. For instance, if a property of type `Geometry` is selected, the transformation dropdown will offer to filter the _Geometry Type_, the _Area_ covered by the geometry, or its _WKT Representation_.
 * In the _Filter Operator_ column, a dropdown offers operators that will compare the property's value to a user-defined filter value. The operators offered depend on the type of property and the value transformation selected. For instance, when selecting _Area_ transformation of a geometric property, the dropdown will offer operators allowing numeric comparisons (e.g., for equality, greater than, less than, and so forth).
 * In the _Filter Value_ column you will - for most filters - see a text box, in which you define a specific value that is used to compare the property's value to by using the defined transformation and operator.
+
+All properties with filters defined will show the symbol `⛛` in the _Filter_ column of the _Database Structure_ tree. The superscript number indicates the number of filters that are defined on the property.
 
 ### Multiple Filters
 By adding more filters, you have to select how the filters are logically combined when evaluated against entities in the the database. The dropdown in the first cell of each additional filter row in the filters table usually offers to combine filters using _And_ or _Or_. While running the analysis, the filters are applied one after the other in the order as present in the table.
@@ -54,8 +58,33 @@ By combining grouping and aggregation, the resulting table of entities can be re
 
 > **Example**: Say a database holds `Countries` as top-level entity types, and as child entity types of countries it stores `Cities`. Now we select `Cities` as the output object. We now group by the city property `Governing Party` and aggregate the property `Population` using the _Mean value_ function. This way we get a sortable table showing all distinct governing parties of any city in the first column, and the average population of the citites governed by each party in the second column.
 
-# Additional Features
-* Loading a stored analysis
-* Saving the current analysis
-* Toggling full screen
-* ...
+All properties that are grouped will show the symbol ☍ in the _Aggregate_ column of the _Database Structure_ tree. All properties that are aggregated will show a symbol in the same column. The symbol for aggregation reflects the type of aggregation function selected in respective dropdown box in the _Aggregates_ tab.
+
+# Saving and Loading an Analysis
+At any time, you may click the _Save_ and _Load_ buttons next to the _Analysis Options_ heading. When saving an analysis, the current options are stored to a file, which is downloaded automatically by the browser. To restore saved analysis options, click the _Load_ button and select the downloaded analysis file.
+
+Note that saving and loading only affects the analysis options, not the result of the analysis. That is, when an analysis is loaded the tool will restore the stored analysis options in the user interface and then automatically run the analysis on the current live data.
+
+## Working with Analysis Results
+Clicking the _Get Results_ button in the _Results_ pane will trigger the analysis and display the results. The _Result_ pane can be toggled to display full screen by clicking the _Toggle Fullscreen_ button. For table and geomap result displays, clicking the _GeoJSON_ button will download a GeoJSON file representing the geometric shapes attached to the entities in the result (if any). These GeoJSON files can be imported in various GIS systems like QGIS, ArcGIS, and in frameworks like Leaflet or OpenLayers.
+
+### Table Results
+When results are displayed as a table or geomap, additional options appear in the _Results_ pane above the table:
+* _Excel_ button: Download the result table as an Excel file
+* _Copy_ button: Copy the table to the clipboard
+* _Print_ button: Prepare the table for printing in the browser
+* _Columns_ button: Allows to pick which columns shall be displayed or hidden in the table
+
+Just above the table there are additional information or interaction items:
+* _Paging_: The tables are always paginated, i.e. each page display is limited to a number of rows. You can select the number of rows to display in each page and you can also browse through the pages (if there are multiple pages).
+* _Search_: This textbox allows you to enter search term. The table is then filtered to those rows in which any cell contains the search term.
+
+Clicking in the table header cells allows to sort the table either in ascending or descending order. Additional sort criteria can be added by holding down the `Shift` key while clicking on a header cell.
+
+### Geomap Results
+If results are displayed as a geomap and there are entities in the result that have geographical data attached, then a map will show the attached shapes (points, polygons, or whatever type of geometry is used as geographical data). Each shape represents one entity. By clicking a shape in the map, a popup window will show the properties of the clicked entity.
+
+### Entity Details Browser
+The cells in a tabular result or the popups in a geomap result might contain buttons in some cases:
+* A button with a `☷` symbol followed by the name or ID of an entity represents an entity. When clicked, the details of the entity will show up in a popup window.
+* A button labeled `⊞ Show` represents a table property of the entity. When clicked, the table will be displayed in a popup window.

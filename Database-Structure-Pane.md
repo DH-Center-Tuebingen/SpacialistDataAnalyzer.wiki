@@ -4,7 +4,7 @@ This pane contains two parts: a header and a tree representing the nested struct
 
 ## Header
 
-The header displays the name of the logged in user and a link to log out of the tool. The header also contains a button labeled with the symbol `↻`. It can be used to [refresh the database](User-Manual#refresh-the-database). The empty space in the header may display some some status text when working with the tool, particularly when lengthy processing is taking place. Most of the time it should however remain empty.
+The header displays the name of the logged in user and a link to log out of the tool. The header also contains a button labeled with the symbol `↻`. It can be used to [refresh the database](User-Manual#refreshing-the-database). The empty space in the header may display some some status text when working with the tool, particularly when lengthy processing is taking place. Most of the time it should however remain empty.
 
 ## Tree
 

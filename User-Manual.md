@@ -17,11 +17,11 @@
 # Main Window
 The Spacialist Data Analyzer main window as displayed below is organized into three panes:
 
-* **Database Structure**: this pane on the left (indicated with red coloring in the screenshot below) renders a tree-like, expandable view of the structure of entities in the database. Its header shows the name of the logged in user. The header also includes a button that allows reloading the database.
+* **[Database Structure](Database-Structure-Pane)**: this pane on the left (indicated with red coloring in the screenshot below) renders a tree-like, expandable view of the structure of entities in the database. Its header shows the name of the logged in user. The header also includes a button that allows reloading the database.
 
-* **Analysis Options**: this top-right pane (indicated with green coloring in the screenshot below) includes three tabs, which allow to control what kind of data is being output, what filters are defined on the data, and how properties of the output data are grouped and aggregated. In its header the pane also includes buttons to reset the analysis, and to save and load analyses to and from files, respectively.
+* **[Analysis Options](Analysis-Options-Pane)**: this top-right pane (indicated with green coloring in the screenshot below) includes three tabs, which allow to control what kind of data is being output, what filters are defined on the data, and how properties of the output data are grouped and aggregated. In its header the pane also includes buttons to reset the analysis, and to save and load analyses to and from files, respectively.
 
-* **Result**: this bottom-right pane (indicated with blue coloring in the screenshot below) shows the analysis result upon clicking the `Get Result` button. The result pane might then show a single value, a table or a geomap, depending on the analysis options.
+* **[Result](Result-Pane)**: this bottom-right pane (indicated with blue coloring in the screenshot below) shows the analysis result upon clicking the `Get Result` button. The result pane might then show a single value, a table or a geomap, depending on the analysis options.
 
 ![main-window-layout]
 

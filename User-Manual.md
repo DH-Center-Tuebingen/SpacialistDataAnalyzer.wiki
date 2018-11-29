@@ -24,6 +24,36 @@ To define a filter, go to the _Filter_ tab in the _Analysis Options_ pane. In th
 * In the _Filter Operator_ column, a dropdown offers operators that will compare the property's value to a user-defined filter value. The operators offered depend on the type of property and the value transformation selected. For instance, when selecting _Area_ transformation of a geometric property, the dropdown will offer operators allowing numeric comparisons (e.g., for equality, greater than, less than, and so forth).
 * In the _Filter Value_ column you will - for most filters - see a text box, in which you define a specific value that is used to compare the property's value to by using the defined transformation and operator.
 
+### Multiple Filters
+By adding more filters, you have to select how the filters are logically combined when evaluated against entities in the the database. The dropdown in the first cell of each additional filter row in the filters table usually offers to combine filters using _And_ or _Or_. While running the analysis, the filters are applied one after the other in the order as present in the table.
+
+> **Example**: If there are three filters in the table: `Filter1` _Or_ `Filter2` _And_ `Filter3`. For each entity, the analysis first checks whether `Filter1` matches. If it does, `Filter2` is evaluated. Because of the _Or_ conjunction, those entities where `Filter1` or `Filter2` match, continue to be evaluated. Of the remaining entities, only those where `Filter3` matches (due to the logical _And_ conjunction), are finally considered for the analysis.
+
+### Filters on a Table's Properties
+In some databases entities may have attributes that do not have an atomic value, but a table of values. These table properties then show child properties in the _Database Structure_ tree, each reflecting a column of the table property.
+
+When defining filters for a table property, an additional logical conjunction is available in the dropdown box, which is called _Combined With_. Such a combination of filters on properties of a table makes sure that only those rows of the table are further considered for the analysis, that match the combined filters.
+
+> **Example**: A table property has three column properties: `Type`, `Count` and `Notes`. Having filters on `Type` and `Count` with the _Combined With_ conjunction means that for each row the analysis engine checks whether both filters match. If not, the row is discarded when computing analysis results.
+
+The checkbox below the filter table defines, if checked, that discarded rows are ignored when computing aggregate values (see the section on Aggregates and Grouping)
+
+### Filters on Ancestors or Descendants
+Filters may not only be defined for the output entity type's properties. Filters may also be defined for properties of entity types that are above or below the output entity type in terms of hierarchical nesting.
+
+> **Example**: Say a database holds `Countries` as top-level entity types, and as child entity types of countries it stores `Cities`. Now we select `Cities` as the output object. We can then define a filter on a property of the parent entity type `Country`, e.g. that the country's GDP per capita is lower than $10,000. This way we can get a list of all cities that lie in such countries. 
+
+## Aggregates and Grouping
+If tabular result output was selected, the _Analysis Options_ pane shows an additional tab _Aggregates_. In this tab you may optionally define which properties of the resulting table shall be aggregated and/or grouped.
+
+Grouping means that a column of the result table is reduced to its unique values. Grouping can be applied to multiple columns, whereas the result table is then reduced to unique combinations of all grouped properties.
+
+Aggregation means that all values in a column of the result table are aggregated into one single value by applying an aggregation function. Typical aggregation functions are counting, identifying the minimum value, computing the sum of all values, and so forth, depending on the type of property.
+
+By combining grouping and aggregation, the resulting table of entities can be reduced to generate all sorts of statistics.
+
+> **Example**: Say a database holds `Countries` as top-level entity types, and as child entity types of countries it stores `Cities`. Now we select `Cities` as the output object. We now group by the city property `Governing Party` and aggregate the property `Population` using the _Mean value_ function. This way we get a sortable table showing all distinct governing parties of any city in the first column, and the average population of the citites governed by each party in the second column.
+
 # Additional Features
 * Loading a stored analysis
 * Saving the current analysis

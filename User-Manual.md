@@ -85,6 +85,6 @@ Clicking in the table header cells allows to sort the table either in ascending 
 If results are displayed as a geomap and there are entities in the result that have geographical data attached, then a map will show the attached shapes (points, polygons, or whatever type of geometry is used as geographical data). Each shape represents one entity. By clicking a shape in the map, a popup window will show the properties of the clicked entity.
 
 ### Entity Details Browser
-The cells in a tabular result or the popups in a geomap result might contain buttons in some cases:
-* A button with a `☷` symbol followed by the name or ID of an entity represents an entity. When clicked, the details of the entity will show up in a popup window.
+The cells in a tabular display or the popups in a geomap result might contain buttons in some cases:
+* A button with a `☷` symbol followed by the name or ID of an entity represents an entity. When clicked, the details of the entity will show up in an _Entity Details_ popup window.
 * A button labeled `⊞ Show` represents a table property of the entity. When clicked, the table will be displayed in a popup window.

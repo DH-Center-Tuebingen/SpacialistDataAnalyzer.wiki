@@ -1,3 +1,19 @@
+# Contents
+
+* **[Main Window](#main-window)**
+* **[Running an Analysis](#running-an-analysis)**
+  * [Picking an Output Object](#picking-an-output-object)
+  * [Filtering the Data](#filtering-the-data)
+    * [Multiple Filters](#multiple-filters)
+    * [Filters on Table Properties](#filters-on-table-properties)
+    * [Filters on Ancestors or Descendants](#filters-on-ancestors-or-descendants)
+  * [Aggregates and Grouping](#aggregates-and-grouping)
+  * [Working with Analysis Results](#working-with-analysis-results)
+    * [Table Results](#table-results)
+    * [Geomap Results](#geomap-results)
+    * [Entity Details Browser](#entity-details-browser)
+* **[Saving and Loading an Analysis](#saving-and-loading-an-analysis)**
+
 # Main Window
 The Spacialist Data Analyzer main window as displayed below is organized into three panes:
 
@@ -11,7 +27,7 @@ The Spacialist Data Analyzer main window as displayed below is organized into th
 
 The contents and symbols in the user interface will become clear after reading the following part on how to run a data analysis.
 
-# Running a Data Analysis
+# Running an Analysis
 
 ## Picking an Output Object
 
@@ -44,7 +60,7 @@ By adding more filters, you have to select how the filters are logically combine
 
 > **Example**: If there are three filters in the table: `Filter1` _Or_ `Filter2` _And_ `Filter3`. For each entity, the analysis first checks whether `Filter1` matches. If it does, `Filter2` is evaluated. Because of the _Or_ conjunction, those entities where `Filter1` or `Filter2` match, continue to be evaluated. Of the remaining entities, only those where `Filter3` matches (due to the logical _And_ conjunction), are finally considered for the analysis.
 
-### Filters on a Table's Properties
+### Filters on Table Properties
 
 In some databases entities may have attributes that do not have an atomic value, but a table of values. These table properties then show child properties in the _Database Structure_ tree, each reflecting a column of the table property.
 
@@ -74,12 +90,6 @@ By combining grouping and aggregation, the resulting table of entities can be re
 
 All properties that are grouped will show the symbol `☍` in the _Aggregate_ column of the _Database Structure_ tree. All properties that are aggregated will show a symbol in the same column. The symbol for aggregation reflects the type of aggregation function selected in respective dropdown box in the _Aggregates_ tab (e.g. `∑` for sum).
 
-# Saving and Loading an Analysis
-
-At any time, you may click the _Save_ and _Load_ buttons next to the _Analysis Options_ heading. When saving an analysis, the current options are stored to a file, which is downloaded automatically by the browser. To restore saved analysis options, click the _Load_ button and select the downloaded analysis file.
-
-Note that saving and loading only affects the analysis options, not the result of the analysis. That is, when an analysis is loaded the tool will restore the stored analysis options in the user interface and then automatically run the analysis on the current live data.
-
 ## Working with Analysis Results
 
 Clicking the _Get Results_ button in the _Results_ pane will trigger the analysis and display the results. The _Result_ pane can be toggled to display full screen by clicking the _Toggle Fullscreen_ button. For table and geomap result displays, clicking the _GeoJSON_ button will download a GeoJSON file representing the geometric shapes attached to the entities in the result (if any). These GeoJSON files can be imported in various GIS systems like QGIS, ArcGIS, and in frameworks like Leaflet or OpenLayers.
@@ -107,5 +117,11 @@ If results are displayed as a geomap and there are entities in the result that h
 The cells in a tabular display or the popups in a geomap result might contain buttons in some cases:
 * A button with a `☷` symbol followed by the name or ID of an entity represents an entity. When clicked, the details of the entity will show up in an _Entity Details_ popup window.
 * A button labeled `⊞ Show` represents a table property of the entity. When clicked, the table will be displayed in a popup window.
+
+# Saving and Loading an Analysis
+
+At any time, you may click the _Save_ and _Load_ buttons next to the _Analysis Options_ heading. When saving an analysis, the current options are stored to a file, which is downloaded automatically by the browser. To restore saved analysis options, click the _Load_ button and select the downloaded analysis file.
+
+Note that saving and loading only affects the analysis options, not the result of the analysis. That is, when an analysis is loaded the tool will restore the stored analysis options in the user interface and then automatically run the analysis on the current live data.
 
 [main-window-panes]: https://eScienceCenter.github.io/assets/SpacialistDataAnalyzer/screenshots/main-window-panes.png "Main Window Layout"

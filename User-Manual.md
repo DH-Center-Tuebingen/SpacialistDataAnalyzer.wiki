@@ -1,11 +1,20 @@
 # Main Window
 The Spacialist Data Analyzer main window as displayed below is organized into three panes:
-* **Database Structure**: this pane on the left renders a tree-like, expandable view of the structure of entities in the database. Its header shows the name of the logged in user. The header also includes a button that allows reloading the database.
-* **Analysis Options**: this top-right pane includes three tabs, which allow to control what kind of data is being output, what filters are defined on the data, and how properties of the output data are grouped and aggregated. In its header the pane also includes buttons to reset the analysis, and to save and load analyses to and from files, respectively.
-* **Result**: this bottom-right pane shows the analysis result upon clicking the `Get Result` button. The result pane might then show a single value, a table or a geomap, depending on the analysis options.
 
-# How to Run a Data Analysis
+* **Database Structure**: this pane on the left (indicated with red coloring in the screenshot below) renders a tree-like, expandable view of the structure of entities in the database. Its header shows the name of the logged in user. The header also includes a button that allows reloading the database.
+
+* **Analysis Options**: this top-right pane (indicated with green coloring in the screenshot below) includes three tabs, which allow to control what kind of data is being output, what filters are defined on the data, and how properties of the output data are grouped and aggregated. In its header the pane also includes buttons to reset the analysis, and to save and load analyses to and from files, respectively.
+
+* **Result**: this bottom-right pane (indicated with blue coloring in the screenshot below) shows the analysis result upon clicking the `Get Result` button. The result pane might then show a single value, a table or a geomap, depending on the analysis options.
+
+![main-window-panes]
+
+The contents and symbols in the user interface will become clear after reading the following part on how to run a data analysis.
+
+# Running a Data Analysis
+
 ## Picking an Output Object
+
 The first step when running an analysis, is deciding what kind of information shall be displayed as a result. To do so, make sure the _Output_ tab is selected in the _Analysis Options_ pane. Then click either an entity type (bold all-caps typeface in the tree) or a property of an entity type (after expanding the properties using the _Show Properties_ button) from the tree in the _Database Structure_ pane.
 
 * After picking an entity type, the _Output_ tab will show a dropdown with options related to how the entity data shall be displayed in the _Result_ pane. Supported displays are _Table_ (display a table with entities and their properties), _Geomap_ (a map displaying the resulting entities as geometric shapes), and _Count_ (displaying the number of resulting entities)
@@ -17,6 +26,7 @@ Additionally, the _Output_ tab includes a checkbox labeled _Perform hierarchical
 The selected output object will show a symbol in the _Output_ column of the _Database Structure_ tree to indicate the selection, e.g. `⊞`, when table output was selected.
 
 ## Filtering the Data
+
 After picking an output object, the data can be filtered before running the analysis. Filtering means to define conditions that decide whether a specific entity in the database shall be considered for the analysis or not.
 
 > **Example**: when entity type `Fundstelle` was selected as the output object, you may choose to analyze only those `Fundstelle` entities that cover an area of at least 5,000 square meters. To achieve this you would define a filter on the `Geometry` property.
@@ -29,11 +39,13 @@ To define a filter, go to the _Filter_ tab in the _Analysis Options_ pane. In th
 All properties with filters defined will show the symbol `⛛` in the _Filter_ column of the _Database Structure_ tree. The superscript number indicates the number of filters that are defined on the property.
 
 ### Multiple Filters
+
 By adding more filters, you have to select how the filters are logically combined when evaluated against entities in the the database. The dropdown in the first cell of each additional filter row in the filters table usually offers to combine filters using _And_ or _Or_. While running the analysis, the filters are applied one after the other in the order as present in the table.
 
 > **Example**: If there are three filters in the table: `Filter1` _Or_ `Filter2` _And_ `Filter3`. For each entity, the analysis first checks whether `Filter1` matches. If it does, `Filter2` is evaluated. Because of the _Or_ conjunction, those entities where `Filter1` or `Filter2` match, continue to be evaluated. Of the remaining entities, only those where `Filter3` matches (due to the logical _And_ conjunction), are finally considered for the analysis.
 
 ### Filters on a Table's Properties
+
 In some databases entities may have attributes that do not have an atomic value, but a table of values. These table properties then show child properties in the _Database Structure_ tree, each reflecting a column of the table property.
 
 When defining filters for a table property, an additional logical conjunction is available in the dropdown box, which is called _Combined With_. Such a combination of filters on properties of a table makes sure that only those rows of the table are further considered for the analysis, that match the combined filters.
@@ -43,11 +55,13 @@ When defining filters for a table property, an additional logical conjunction is
 The checkbox below the filter table defines, if checked, that discarded rows are ignored when computing aggregate values (see the section on Aggregates and Grouping)
 
 ### Filters on Ancestors or Descendants
+
 Filters may not only be defined for the output entity type's properties. Filters may also be defined for properties of entity types that are above or below the output entity type in terms of hierarchical nesting.
 
 > **Example**: Say a database holds `Countries` as top-level entity types, and as child entity types of countries it stores `Cities`. Now we select `Cities` as the output object. We can then define a filter on a property of the parent entity type `Country`, e.g. that the country's GDP per capita is lower than $10,000. This way we can get a list of all cities that lie in such countries. 
 
 ## Aggregates and Grouping
+
 If tabular result output was selected, the _Analysis Options_ pane shows an additional tab _Aggregates_. In this tab you may optionally define which properties of the resulting table shall be aggregated and/or grouped.
 
 Grouping means that a column of the result table is reduced to its unique values. Grouping can be applied to multiple columns, whereas the result table is then reduced to unique combinations of all grouped properties.
@@ -61,14 +75,17 @@ By combining grouping and aggregation, the resulting table of entities can be re
 All properties that are grouped will show the symbol `☍` in the _Aggregate_ column of the _Database Structure_ tree. All properties that are aggregated will show a symbol in the same column. The symbol for aggregation reflects the type of aggregation function selected in respective dropdown box in the _Aggregates_ tab (e.g. `∑` for sum).
 
 # Saving and Loading an Analysis
+
 At any time, you may click the _Save_ and _Load_ buttons next to the _Analysis Options_ heading. When saving an analysis, the current options are stored to a file, which is downloaded automatically by the browser. To restore saved analysis options, click the _Load_ button and select the downloaded analysis file.
 
 Note that saving and loading only affects the analysis options, not the result of the analysis. That is, when an analysis is loaded the tool will restore the stored analysis options in the user interface and then automatically run the analysis on the current live data.
 
 ## Working with Analysis Results
+
 Clicking the _Get Results_ button in the _Results_ pane will trigger the analysis and display the results. The _Result_ pane can be toggled to display full screen by clicking the _Toggle Fullscreen_ button. For table and geomap result displays, clicking the _GeoJSON_ button will download a GeoJSON file representing the geometric shapes attached to the entities in the result (if any). These GeoJSON files can be imported in various GIS systems like QGIS, ArcGIS, and in frameworks like Leaflet or OpenLayers.
 
 ### Table Results
+
 When results are displayed as a table or geomap, additional options appear in the _Results_ pane above the table:
 * _Excel_ button: Download the result table as an Excel file
 * _Copy_ button: Copy the table to the clipboard
@@ -82,9 +99,13 @@ Just above the table there are additional information or interaction items:
 Clicking in the table header cells allows to sort the table either in ascending or descending order. Additional sort criteria can be added by holding down the `Shift` key while clicking on a header cell.
 
 ### Geomap Results
+
 If results are displayed as a geomap and there are entities in the result that have geographical data attached, then a map will show the attached shapes (points, polygons, or whatever type of geometry is used as geographical data). Each shape represents one entity. By clicking a shape in the map, a popup window will show the properties of the clicked entity.
 
 ### Entity Details Browser
+
 The cells in a tabular display or the popups in a geomap result might contain buttons in some cases:
 * A button with a `☷` symbol followed by the name or ID of an entity represents an entity. When clicked, the details of the entity will show up in an _Entity Details_ popup window.
 * A button labeled `⊞ Show` represents a table property of the entity. When clicked, the table will be displayed in a popup window.
+
+[main-window-panes]: https://eScienceCenter.github.io/assets/SpacialistDataAnalyzer/screenshots/main-window-panes.png "Panes of the Main Window"

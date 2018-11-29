@@ -13,6 +13,7 @@
     * [Geomap Results](#geomap-results)
     * [Entity Details Browser](#entity-details-browser)
 * **[Saving and Loading an Analysis](#saving-and-loading-an-analysis)**
+* **[Refreshing the Database](#refreshing-the-database)**
 
 # Main Window
 The Spacialist Data Analyzer main window as displayed below is organized into three panes:
@@ -123,5 +124,11 @@ The cells in a tabular display or the popups in a geomap result might contain bu
 At any time, you may click the _Save_ and _Load_ buttons next to the _Analysis Options_ heading. When saving an analysis, the current options are stored to a file, which is downloaded automatically by the browser. To restore saved analysis options, click the _Load_ button and select the downloaded analysis file.
 
 Note that saving and loading only affects the analysis options, not the result of the analysis. That is, when an analysis is loaded the tool will restore the stored analysis options in the user interface and then automatically run the analysis on the current live data.
+
+# Refreshing the Database
+
+Spacialist Data Analyzer works with a cached local copy of a subset of the database to speed up analysis. By clicking the `↻` button in the header of the _Database Structure_ pane, the tool will refresh the local database cache based on current live data from the database. This process may take a couple of seconds. 
+
+If the data model of your database contains computed properties, the tool will start processing those computed properties in the background. This may take several minutes, depending on the complexity of computed properties and the number of entities in the database. However, most of the data will be available for analysis during this background processing. During background processing the status line next to the `↻` button will read "Processing in background".
 
 [main-window-layout]: https://raw.githubusercontent.com/eScienceCenter/eScienceCenter.github.io/master/assets/SpacialistDataAnalyzer/screenshots/main-window-panes.png "Main Window Layout"

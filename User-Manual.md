@@ -108,4 +108,4 @@ The cells in a tabular display or the popups in a geomap result might contain bu
 * A button with a `☷` symbol followed by the name or ID of an entity represents an entity. When clicked, the details of the entity will show up in an _Entity Details_ popup window.
 * A button labeled `⊞ Show` represents a table property of the entity. When clicked, the table will be displayed in a popup window.
 
-[main-window-panes]: https://eScienceCenter.github.io/assets/SpacialistDataAnalyzer/screenshots/main-window-panes.png "Panes of the Main Window"
+[main-window-panes]: https://eScienceCenter.github.io/assets/SpacialistDataAnalyzer/screenshots/main-window-panes.png "Main Window Layout"

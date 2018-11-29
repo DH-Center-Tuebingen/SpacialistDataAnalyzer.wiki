@@ -58,7 +58,7 @@ By combining grouping and aggregation, the resulting table of entities can be re
 
 > **Example**: Say a database holds `Countries` as top-level entity types, and as child entity types of countries it stores `Cities`. Now we select `Cities` as the output object. We now group by the city property `Governing Party` and aggregate the property `Population` using the _Mean value_ function. This way we get a sortable table showing all distinct governing parties of any city in the first column, and the average population of the citites governed by each party in the second column.
 
-All properties that are grouped will show the symbol ☍ in the _Aggregate_ column of the _Database Structure_ tree. All properties that are aggregated will show a symbol in the same column. The symbol for aggregation reflects the type of aggregation function selected in respective dropdown box in the _Aggregates_ tab.
+All properties that are grouped will show the symbol `☍` in the _Aggregate_ column of the _Database Structure_ tree. All properties that are aggregated will show a symbol in the same column. The symbol for aggregation reflects the type of aggregation function selected in respective dropdown box in the _Aggregates_ tab (e.g. `∑` for sum).
 
 # Saving and Loading an Analysis
 At any time, you may click the _Save_ and _Load_ buttons next to the _Analysis Options_ heading. When saving an analysis, the current options are stored to a file, which is downloaded automatically by the browser. To restore saved analysis options, click the _Load_ button and select the downloaded analysis file.

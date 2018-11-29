@@ -1,6 +1,7 @@
 # Contents
 
 * **[Main Window](#main-window)**
+
 * **[Running an Analysis](#running-an-analysis)**
   * [Picking an Output Object](#picking-an-output-object)
   * [Filtering the Data](#filtering-the-data)
@@ -12,6 +13,7 @@
     * [Table Results](#table-results)
     * [Geomap Results](#geomap-results)
     * [Entity Details Browser](#entity-details-browser)
+
 * **[Saving and Loading an Analysis](#saving-and-loading-an-analysis)**
 
 # Main Window
@@ -23,7 +25,7 @@ The Spacialist Data Analyzer main window as displayed below is organized into th
 
 * **Result**: this bottom-right pane (indicated with blue coloring in the screenshot below) shows the analysis result upon clicking the `Get Result` button. The result pane might then show a single value, a table or a geomap, depending on the analysis options.
 
-![main-window-panes]
+![main-window-layout]
 
 The contents and symbols in the user interface will become clear after reading the following part on how to run a data analysis.
 
@@ -124,4 +126,4 @@ At any time, you may click the _Save_ and _Load_ buttons next to the _Analysis O
 
 Note that saving and loading only affects the analysis options, not the result of the analysis. That is, when an analysis is loaded the tool will restore the stored analysis options in the user interface and then automatically run the analysis on the current live data.
 
-[main-window-panes]: https://eScienceCenter.github.io/assets/SpacialistDataAnalyzer/screenshots/main-window-panes.png "Main Window Layout"
+[main-window-layout]: https://raw.githubusercontent.com/eScienceCenter/eScienceCenter.github.io/master/assets/SpacialistDataAnalyzer/screenshots/main-window-panes.png "Main Window Layout"

@@ -6,7 +6,7 @@ In addition, there are three buttons next to the heading: One button to clear th
 
 When the output tab is activated, you may choose the main analysis object by clicking an entity type or property in the tree in the [Database Structure Pane](Database-Structure-Pane). 
 
-<kbd><img width="600" src="https://github.com/eScienceCenter/eScienceCenter.github.io/blob/master/assets/SpacialistDataAnalyzer/screenshots/analysis-options-pane-output.png?raw=true"></kbd>
+![Analysis Options Pane - Output Tab](https://github.com/eScienceCenter/eScienceCenter.github.io/blob/master/assets/SpacialistDataAnalyzer/screenshots/analysis-options-pane-output.png?raw=true)
 
 > **Example**: In the screenshot, the user has selected entity type _Fundstelle_ as the analysis object. The resulting entities will be displayed in a table. The user has opted to perform a hierarchical analysis, which means that only those _Fundstelle_ entities, which are a direct descendant of any top-level _Orte_ entity, will be processed during analysis, and all other entities will be ignored. Note that since the [Database Structure Pane](Database-Structure-Pane) shows that there are no other nesting levels where _Fundstelle_ entities occur in the database, in this particular case the checkbox will have no effect on the result.
 
@@ -32,13 +32,13 @@ The table of filters exposes five columns:
 
 The checkbox below the table TODO.
 
-<kbd><img src="https://github.com/eScienceCenter/eScienceCenter.github.io/blob/master/assets/SpacialistDataAnalyzer/screenshots/analysis-options-pane-filters.png?raw=true"></kbd>
+![Analysis Options Pane - Filters Tab](https://github.com/eScienceCenter/eScienceCenter.github.io/blob/master/assets/SpacialistDataAnalyzer/screenshots/analysis-options-pane-filters.png?raw=true)
 
 > **Example**: TODO
 
 ## Aggregates Tab
 
-<img align="right" width="350" src="https://github.com/eScienceCenter/eScienceCenter.github.io/blob/master/assets/SpacialistDataAnalyzer/screenshots/analysis-options-pane-aggregates.png?raw=true">
+![Analysis Options Pane - Aggregates Tab](https://github.com/eScienceCenter/eScienceCenter.github.io/blob/master/assets/SpacialistDataAnalyzer/screenshots/analysis-options-pane-aggregates.png?raw=true)
 
 Blah blah
 

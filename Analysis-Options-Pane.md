@@ -44,8 +44,19 @@ If at least one table property of the output object is part of the filters, then
 
 ## Aggregates Tab
 
+If tabular result output was selected in the [output tab](#output-tab), the _Aggregates_ tab becomes visible, allowing grouping and aggregation. This is the last step performed during processing of the analysis, after the filters have been applied.
+
+**Grouping** means that a column of the result table is reduced to its unique values. Grouping can be applied to multiple columns, whereas the result table is then reduced to unique combinations of all grouped properties.
+
+**Aggregation** means that all values in a column of the result table are aggregated into one single value by applying an aggregation function. Typical aggregation functions are counting, identifying the minimum value, computing the sum of all values, and so forth, depending on the type of property.
+
+In the resulting grouped/aggregated table, the first columns will contain the grouped properties, followed by the aggregated properties. All other properties, which are neither grouped nor aggregated, will not be shown in the resulting table.
+
 ![Analysis Options Pane - Aggregates Tab](https://github.com/eScienceCenter/eScienceCenter.github.io/blob/master/assets/SpacialistDataAnalyzer/screenshots/analysis-options-pane-aggregates.png?raw=true)
 
-Blah blah
-
-> **Example**: blah blah
+> **Example**: in the screenshot, we have one grouped property and four aggregate properties:
+> * The _Fundobjekte_ property was selected for grouping. This means that the first row of the result table will contain all distinct values of this property in entities that match the filters. 
+> * As the first aggregate property we see that _ID_ values are aggregated using `# Count` for each group. The _ID_ property, which every entity has by default, is a unique number. This property therefore serves well to perform counting of entities. 
+> * The _Name_ property is aggregated by `☷ List of entities`, which means that this column will show a list of buttons that allow the user to inspect all entity details for each group.
+> * The _Anzahl_ property of the _Fundstelle Statistik_ table property is aggregated by calculating a `∑ Sum of values` for each group.
+> * Finally, the _Dichte (Ar)_ property of this table property is aggregated by calculating its `⌀ Mean value` for each group.

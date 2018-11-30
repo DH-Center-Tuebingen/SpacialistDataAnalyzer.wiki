@@ -60,3 +60,5 @@ In the resulting grouped/aggregated table, the first columns will contain the gr
 > * The _Name_ property is aggregated by `☷ List of entities`, which means that this column will show a list of buttons that allow the user to inspect all entity details for each group.
 > * The _Anzahl_ property of the _Fundstelle Statistik_ table property is aggregated by calculating a `∑ Sum of values` for each group.
 > * Finally, the _Dichte (Ar)_ property of this table property is aggregated by calculating its `⌀ Mean value` for each group.
+
+See an example of the resulting table for the settings in the above screenshots in the [Result Pane](Result-Pane) description.

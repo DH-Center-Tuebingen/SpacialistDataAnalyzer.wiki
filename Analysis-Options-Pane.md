@@ -35,8 +35,12 @@ If at least one table property of the output object is part of the filters, then
 ![Analysis Options Pane - Filters Tab](https://github.com/eScienceCenter/eScienceCenter.github.io/blob/master/assets/SpacialistDataAnalyzer/screenshots/analysis-options-pane-filters.png?raw=true)
 
 > **Example**: In the screenshot, four filters are defined:
-> 1. blah
-> 2. dah
+> 1. _Geometry of Fundstelle_: This filter matches for _Fundstelle_ entities that cover an area of at least 20,000 square feet. Before the comparison is done, the geometry is transformed by determining its `⛶ Area`.
+> 2. _Fundobjekte in Prospektionsfunde of Fundstelle_: This filter is on a column property of the table property _Prospektionsfunde_. In the database tree we see this is a property of type _single choice_. The filter looks for _Fundobjekte_ that are _Kochware_.
+> 3. _Anzahl in Prospektionsfunde of Fundstelle_: This filter is on another column of the same table property, asserting that more than 10 items of _Kochware_ are present. This filter is _Combined With_ the previous filter, meaning that both filters must match in each row of the table property.
+> 4. _Surveyfläche Statistik of Surveyfläche_: This filter is on a table property, asserting that the table should contain at least 30 rows, i.e. this filters for survey areas where at least 30 different objects were found. This filter makes use of the filter trasformation `☰ Number of rows`, converting the whole table to a number before applying filter operator and value. Note that this filter is not on the actual analysis object (which would be _Fundstelle_), but on child entities of type _Surveyfläche_. So this filter makes sure that only those _Fundstelle_ entities, which have at least one child entity of type _Surveyfläche_ that has at least 30 rows in its _Surveyfläche Statistik_ table property, remain in the analysis.
+>
+> The checkbox below the table is activated, meaning that before computing [aggregates](#aggregates-tab), the _Prospektionfunde_ table of each _Fundstelle_ is reduced to those rows that match filters 2 and 3.
 
 ## Aggregates Tab
 

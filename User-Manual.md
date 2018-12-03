@@ -32,7 +32,7 @@ The contents and symbols in the user interface will become clear after reading t
 
 ## Picking an Output Object
 
-The first step when running an analysis, is deciding what kind of information shall be displayed as a result. To do so, make sure the _Output_ tab is selected in the _Analysis Options_ pane. Then click either an entity type (bold all-caps typeface in the tree) or a property of an entity type (after expanding the properties using the _Show Properties_ button) from the tree in the _Database Structure_ pane.
+The first step when running an analysis, is deciding what kind of information shall be displayed as a result. To do so, make sure the _Output_ tab is selected in the _Analysis Options_ pane. Then click either an entity type (bold all-caps typeface in the tree) or a property of an entity type (after expanding the properties using the `Show Properties` button) from the tree in the _Database Structure_ pane.
 
 * After picking an entity type, the _Output_ tab will show a dropdown with options related to how the entity data shall be displayed in the _Result_ pane. Supported displays are _Table_ (display a table with entities and their properties), _Geomap_ (a map displaying the resulting entities as geometric shapes), and _Count_ (displaying the number of resulting entities)
 
@@ -93,15 +93,15 @@ All properties that are grouped will show the symbol `☍` in the _Aggregate_ co
 
 ## Working with Analysis Results
 
-Clicking the _Get Results_ button in the _Results_ pane will trigger the analysis and display the results. The _Result_ pane can be toggled to display full screen by clicking the _Toggle Fullscreen_ button. For table and geomap result displays, clicking the _GeoJSON_ button will download a GeoJSON file representing the geometric shapes attached to the entities in the result (if any). These GeoJSON files can be imported in various GIS systems like QGIS, ArcGIS, and in frameworks like Leaflet or OpenLayers.
+Clicking the `Get Results` button in the _Results_ pane will trigger the analysis and display the results. The _Result_ pane can be toggled to display full screen by clicking the `◨ Toggle Fullscreen` button. For table and geomap result displays, clicking the `🖫 GeoJSON` button will download a GeoJSON file representing the geometric shapes attached to the entities in the result (if any). These GeoJSON files can be imported in various GIS systems like QGIS, ArcGIS, and in frameworks like Leaflet or OpenLayers.
 
 ### Table Results
 
-When results are displayed as a table or geomap, additional options appear in the _Results_ pane above the table:
-* _Excel_ button: Download the result table as an Excel file
-* _Copy_ button: Copy the table to the clipboard
-* _Print_ button: Prepare the table for printing in the browser
-* _Columns_ button: Allows to pick which columns shall be displayed or hidden in the table
+When results are displayed as a table or geomap, additional buttons may appear in the _Results_ pane above the table:
+* `🖫 Excel`: Download the result table as an Excel file
+* `⎘ Copy`: Copy the table to the clipboard
+* `⎙ Print`: Prepare the table for printing in the browser
+* `▥ Columns`: Allows to pick which columns shall be displayed or hidden in the table
 
 Just above the table there are additional information or interaction items:
 * _Paging_: The tables are always paginated, i.e. each page display is limited to a number of rows. You can select the number of rows to display in each page and you can also browse through the pages (if there are multiple pages).
@@ -121,7 +121,7 @@ The cells in a tabular display or the popups in a geomap result might contain bu
 
 # Saving and Loading an Analysis
 
-At any time, you may click the _Save_ and _Load_ buttons next to the _Analysis Options_ heading. When saving an analysis, the current options are stored to a file, which is downloaded automatically by the browser. To restore saved analysis options, click the _Load_ button and select the downloaded analysis file.
+At any time, you may click the `🖫 Save` and `⮬ Load` buttons next to the _Analysis Options_ heading. When saving an analysis, the current options are stored to a file, which is downloaded automatically by the browser. To restore saved analysis options, click the `⮬ Load` button and select the downloaded analysis file.
 
 Note that saving and loading only affects the analysis options, not the result of the analysis. That is, when an analysis is loaded the tool will restore the stored analysis options in the user interface and then automatically run the analysis on the current live data.
 

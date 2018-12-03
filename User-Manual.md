@@ -32,7 +32,7 @@ The contents and symbols in the user interface will become clear after reading t
 
 ## Picking an Output Object
 
-The first step when running an analysis, is deciding what kind of information shall be displayed as a result. To do so, make sure the _Output_ tab is selected in the _Analysis Options_ pane. Then click either an entity type (bold all-caps typeface in the tree) or a property of an entity type (after expanding the properties using the `Show Properties` button) from the tree in the _Database Structure_ pane.
+The first step when running an analysis, is deciding what kind of information shall be displayed as a result. To do so, make sure the [_Output_ tab](Analysis-Options-Pane#output-tab) is selected in the _Analysis Options_ pane. Then click either an entity type (bold all-caps typeface in the tree) or a property of an entity type (after expanding the properties using the `Show Properties` button) from the tree in the _Database Structure_ pane.
 
 * After picking an entity type, the _Output_ tab will show a dropdown with options related to how the entity data shall be displayed in the _Result_ pane. Supported displays are _Table_ (display a table with entities and their properties), _Geomap_ (a map displaying the resulting entities as geometric shapes), and _Count_ (displaying the number of resulting entities)
 
@@ -48,7 +48,7 @@ After picking an output object, the data can be filtered before running the anal
 
 > **Example**: when entity type `Fundstelle` was selected as the output object, you may choose to analyze only those `Fundstelle` entities that cover an area of at least 5,000 square meters. To achieve this you would define a filter on the `Geometry` property.
 
-To define a filter, go to the _Filter_ tab in the _Analysis Options_ pane. In this tab, each defined filter covers a row in the table. To highlight a row/filter, click the row in the _Entity Type/Property_ column. Then you click any property in the _Database Structure_ tree. Depending on the type of the selected property, the row will then display dropdown boxes or textboxes in the remaining columns:
+To define a filter, go to the [_Filters_ tab](Analysis-Options-Pane#filters-tab) in the _Analysis Options_ pane. In this tab, each defined filter covers a row in the table. To highlight a row/filter, click the row in the _Entity Type/Property_ column. Then you click any property in the _Database Structure_ tree. Depending on the type of the selected property, the row will then display dropdown boxes or textboxes in the remaining columns:
 * In the _Value Transformation_ column, you can define a value transformation before the filtering is applied. For instance, if a property of type `Geometry` is selected, the transformation dropdown will offer to filter the _Geometry Type_, the _Area_ covered by the geometry, or its _WKT Representation_.
 * In the _Filter Operator_ column, a dropdown offers operators that will compare the property's value to a user-defined filter value. The operators offered depend on the type of property and the value transformation selected. For instance, when selecting _Area_ transformation of a geometric property, the dropdown will offer operators allowing numeric comparisons (e.g., for equality, greater than, less than, and so forth).
 * In the _Filter Value_ column you will - for most filters - see a text box, in which you define a specific value that is used to compare the property's value to by using the defined transformation and operator.
@@ -79,7 +79,7 @@ Filters may not only be defined for the output entity type's properties. Filters
 
 ## Aggregates and Grouping
 
-If tabular result output was selected, the _Analysis Options_ pane shows an additional tab _Aggregates_. In this tab you may optionally define which properties of the resulting table shall be aggregated and/or grouped.
+If tabular result output was selected, the _Analysis Options_ pane shows an additional [_Aggregates_ tab](Analysis-Options-Pane#aggregates-tab). In this tab you may optionally define which properties of the resulting table shall be aggregated and/or grouped.
 
 Grouping means that a column of the result table is reduced to its unique values. Grouping can be applied to multiple columns, whereas the result table is then reduced to unique combinations of all grouped properties.
 
@@ -116,7 +116,7 @@ If results are displayed as a geomap and there are entities in the result that h
 ### Entity Details Browser
 
 The cells in a tabular display or the popups in a geomap result might contain buttons in some cases:
-* A button with a `☷` symbol followed by the name or ID of an entity represents an entity. When clicked, the details of the entity will show up in an _Entity Details_ popup window.
+* A button with a `☷` symbol followed by the name or ID of an entity represents an entity. When clicked, the details of the entity will show up in an [_Entity Details Browser_](Result-Pane#entity-details-browser) popup window.
 * A button labeled `⊞ Show` represents a table property of the entity. When clicked, the table will be displayed in a popup window.
 
 # Saving and Loading an Analysis

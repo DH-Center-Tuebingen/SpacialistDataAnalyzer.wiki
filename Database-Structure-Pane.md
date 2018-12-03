@@ -18,6 +18,6 @@ Some entity types may expose nested properties. These table properties (e.g. _Fu
 
 The three columns _Output_, _Filter_, and _Aggregate_, display symbols for any row that is used in the [Analysis Options](Analysis-Options-Pane), respectively.
 
-> **Example**: in the screenshot above, the analysis options specify to output a table (`⊞`) of _FUNDSTELLE_ entities. There is one filter (`⛛`) on each of the properties _Geometry_, _Fundobjekte_ (in table property _Prospektionsfunde), and _Anzahl_ (also in table property _Prospektionsfunde_). The result table is grouped (`☍`) by values of property _Fundobjekte_ in table _Fundstelle Statistik_. The result table also includes a count of _FUNDSTELLE_ entities (`#`), a list of entity _Name_s (`☷`), the average of _Dichte (Ar)_ (`⌀`), and the sum of _Anzahl_ (`∑`) as aggregate properties.
+> **Example**: in the screenshot above, the analysis options specify to output a table (`⊞`) of _FUNDSTELLE_ entities. There is one filter (`⛛`) on each of the properties _Geometry_, _Fundobjekte_ (in table property _Prospektionsfunde_), and _Anzahl_ (also in table property _Prospektionsfunde_). The result table is grouped (`☍`) by values of property _Fundobjekte_ in table _Fundstelle Statistik_. The result table also includes a count of _FUNDSTELLE_ entities (`#`), a list of entity _Name_s (`☷`), the average of _Dichte (Ar)_ (`⌀`), and the sum of _Anzahl_ (`∑`) as aggregate properties.
 
 The row in the tree above which the user hovers the mouse pointer is highlighted with yellow background.

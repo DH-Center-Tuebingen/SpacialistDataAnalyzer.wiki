@@ -97,7 +97,7 @@ Clicking the `Get Results` button in the _Results_ pane will trigger the analysi
 
 ### Table Results
 
-When results are displayed as a table or geomap, additional buttons may appear in the _Results_ pane above the table:
+When results are displayed as a table, additional buttons may appear in the _Results_ pane above the table:
 * `🖫 Excel`: Download the result table as an Excel file
 * `⎘ Copy`: Copy the table to the clipboard
 * `⎙ Print`: Prepare the table for printing in the browser
@@ -109,9 +109,13 @@ Just above the table there are additional information or interaction items:
 
 Clicking in the table header cells allows to sort the table either in ascending or descending order. Additional sort criteria can be added by holding down the `Shift` key while clicking on a header cell.
 
+[Read more on tabular results](Results-Pane#table)
+
 ### Geomap Results
 
 If results are displayed as a geomap and there are entities in the result that have geographical data attached, then a map will show the attached shapes (points, polygons, or whatever type of geometry is used as geographical data). Each shape represents one entity. By clicking a shape in the map, a popup window will show the properties of the clicked entity.
+
+[Read more on geomap results](Results-Pane#geomap)
 
 ### Entity Details Browser
 

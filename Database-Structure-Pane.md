@@ -13,7 +13,7 @@ The main portion of the pane is occupied by a tree-like display of the structure
 > **Example**: in the screenshot, we see that there are 7 entities of type _CONTINENT_ in the database at top level. As child entities of these top-level _CONTINENT_, there are 252 _COUNTRY_ and 37 _HERITAGE_ entities. The _COUNTRY_ entities have a total of 4,426 _CITY_ child entities and 1,055 _HERITAGE_ child entities.
 
 By clicking the `Show Properties` button next to the entity type labels, the list of properties of the entity type fades in. Each property is listed with its label (i.e. _ID_, _Name_, _Geometry_, etc. in the screenshot), its data type (e.g. _Integer_, _Text_, _Geometry_, etc.), and an icon symbol that represents its data type as follows:
-* Integer: `ℤ`,
+* Integer: `ℤ`
 * Number: `ℝ`
 * Percentage: `%`
 * Boolean: `☑`
@@ -26,7 +26,7 @@ By clicking the `Show Properties` button next to the entity type labels, the lis
 * Epoch: `⥈`
 * Dimension: `⛶`
 * List: `☰`
-* Entity: `⍟'
+* Entity: `⍟`
 
 Some entity types may expose nested properties. These table properties (e.g. _Ancestor Entities_ in the screenshot) have child properties, each reflecting a column of the table property.
 

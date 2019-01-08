@@ -1,4 +1,2 @@
-#REDIRECT [[User Manual]]
-
-**[User Manual](User-Manual)** 
+#REDIRECT [["User Manual"]]
 

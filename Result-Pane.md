@@ -26,4 +26,4 @@ On top of the table we see the browsing buttons (`◁` and `▷`), allowing to g
 
 The button `🗗 View this Fundstelle entity in Spacialist`, when clicked, selects the current entity in the Spacialist main window.
 
-Then first row of the table contains information on the hierarchical nesting of the current entity. We see that this entity is a child entity of the top-level element `☷ Place Serra di Cuti (Orte)`.
+Then first row of the table contains information on the hierarchical nesting of the current entity. We see that this entity is a child entity of `☷ Hungary (Country)`.

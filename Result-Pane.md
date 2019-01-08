@@ -6,13 +6,13 @@ Based on the example database and the analysis options shown in the example foll
 
 ![Result Table](https://github.com/eScienceCenter/eScienceCenter.github.io/blob/master/assets/SpacialistDataAnalyzer/screenshots/result-pane-table.png?raw=true)
 
-The table was sorted by the last column, which represents the mean _Dichte (Ar)_ of each group. As we see, the highest _Dichte (Ar)_ (i.e. density) value across all entities that match the filters occurs in those entities where the _Fundstelle Statistik_ contains _Deckziegel_ objects.
+The table was sorted in descending order by the second column, which represents the sum _Population_ of each group. As we see, the highest _Population_ (i.e. density) across cities that match the filters are in the _Europe/Budapest_ timezone.
 
-When clicking, for instance, on the button `☷ Serra di Cuti` in the second column of the first row, the [Entity Details Browser](#entity-details-browser) pops up
+When clicking, for instance, on the button `☷ Budapest` in the third column of the first row, the [Entity Details Browser](#entity-details-browser) pops up.
 
 ## Geomap
 
-When changing the output display to `⚐ Geomap`, we see a map of the place. The blue shapes visualize the _Geometry_ property of each result entity. When clicking on a shape, a small popup with entity details shows up. The map can be zoomed using the `+` and `-` buttons or the mouse wheel. The map display can be fit to the displayed shapes using the `⛶` button.
+When selecting `⚐ Geomap` as output type for all _Heritage_ entities in the country of Austria, we see a map of Austria. The blue markers visualize the _Geometry_ property of each result entity. When clicking on any marker, a small popup with entity details shows up. The map can be zoomed using the `+` and `-` buttons or the mouse wheel. The map display can be fit to the displayed shapes using the `⛶` button.
 
 ![Result Geomap](https://github.com/eScienceCenter/eScienceCenter.github.io/blob/master/assets/SpacialistDataAnalyzer/screenshots/result-pane-geomap.png?raw=true)
 

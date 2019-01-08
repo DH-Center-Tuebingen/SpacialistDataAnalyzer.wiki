@@ -1,4 +1,4 @@
-# Contents
+# User Manual
 
 * **[Main Window](#main-window)**
 * **[Running an Analysis](#running-an-analysis)**

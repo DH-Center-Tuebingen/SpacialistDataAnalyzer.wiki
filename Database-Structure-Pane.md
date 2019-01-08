@@ -1,4 +1,4 @@
-<img style="border: 5px solid black" align="right" width="400" title="Database Structure Pane" alt="Database Structure Pane" src="https://raw.githubusercontent.com/eScienceCenter/eScienceCenter.github.io/master/assets/SpacialistDataAnalyzer/screenshots/database-structure-pane.png">
+<img style="border: 5px solid black" align="right" width="400" title="Database Structure Pane" alt="Database Structure Pane" src="https://github.com/eScienceCenter/eScienceCenter.github.io/blob/master/assets/SpacialistDataAnalyzer/screenshots/database-structure-pane.png?raw=true">
 
 This pane contains two parts: a header and a tree representing the nested structure of entities in the database.
 

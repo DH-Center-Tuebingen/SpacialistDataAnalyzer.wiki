@@ -42,6 +42,8 @@ If at least one table property of the output object is part of the filters, then
 >
 > The checkbox below the table is activated, meaning that before computing [aggregates](#aggregates-tab), the _Ancestor Entities_ table of each _CITY_ is reduced to those rows that match filters 3 and 4.
 
+[Read more](User-Manual#filtering-the-data) about filtering the analysis data.
+
 ## Aggregates Tab
 
 If tabular result output was selected in the [output tab](#output-tab), the _Aggregates_ tab becomes visible, allowing grouping and aggregation. This is the last step performed during processing of the analysis, after the filters have been applied.

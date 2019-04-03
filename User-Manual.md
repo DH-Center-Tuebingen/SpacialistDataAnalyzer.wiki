@@ -34,9 +34,13 @@ The contents and symbols in the user interface will become clear after reading t
 
 The first step when running an analysis, is deciding what kind of information shall be displayed as a result. To do so, make sure the [_Output_ tab](Analysis-Options-Pane#output-tab) is selected in the _Analysis Options_ pane. Then click either an entity type (bold all-caps typeface in the tree) or a property of an entity type (after expanding the properties using the `Show Properties` button) from the tree in the _Database Structure_ pane.
 
+**Selecting How Output is Displayed**
+
 * After picking an entity type, the _Output_ tab will show a dropdown with options related to how the entity data shall be displayed in the _Result_ pane. Supported displays are _Table_ (display a table with entities and their properties), _Geomap_ (a map displaying the resulting entities as geometric shapes), and _Count_ (displaying the number of resulting entities)
 
 * After picking a property, the _Output_ tab shows a dropdown with different options of aggregating the value of the property, depending on the type of property. For example, picking a property of type _Number_, the dropdown will offer to show the count, minimum, maximum, sum and mean value of the property, and a distribution of values.
+
+**Hierarchical Analysis**
 
 Additionally, the _Output_ tab includes a checkbox labeled _Perform hierarchical analysis_, which is checked by default. When performing a hierarchical analysis, the hierarchical nesting level of the selected output object in the database structure tree is considered, and only those entities in the database that are at the same hierarchical level as the one selected in the tree will be included in the analysis. If you prefer not to run the analysis hierarchically, then all entities of the selected output object in the database will be included in the analysis regardless of their nesting level.
 
